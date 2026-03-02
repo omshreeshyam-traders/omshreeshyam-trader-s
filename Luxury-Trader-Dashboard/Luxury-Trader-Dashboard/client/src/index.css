@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Deep Charcoal & Gold Palette */
+  --background: 220 15% 10%;       /* #16191D - Deep Slate */
+  --foreground: 40 20% 97%;        /* #F9F7F2 - Off White */
+  
+  --card: 220 15% 13%;             /* #1C2025 - Slightly lighter slate */
+  --card-foreground: 40 20% 97%;
+  
+  --popover: 220 15% 13%;
+  --popover-foreground: 40 20% 97%;
+  
+  --primary: 45 40% 55%;           /* #C5B380 - Muted Gold */
+  --primary-foreground: 220 15% 10%;
+  
+  --secondary: 220 10% 20%;        /* #2D3136 - Dark Gray */
+  --secondary-foreground: 40 20% 90%;
+  
+  --muted: 220 10% 20%;
+  --muted-foreground: 220 10% 65%;
+  
+  --accent: 45 40% 55%;
+  --accent-foreground: 220 15% 10%;
+  
+  --destructive: 0 60% 45%;        /* Muted Red */
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 220 10% 25%;
+  --input: 220 10% 20%;
+  --ring: 45 40% 55%;
+  
+  --radius: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    @apply text-primary;
+  }
+  .bg-gold {
+    @apply bg-primary;
+  }
+  .border-gold {
+    @apply border-primary/30;
+  }
+  
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-md border border-white/5 shadow-xl;
+  }
+
+  .gold-gradient {
+    background: linear-gradient(135deg, hsl(45 40% 55%), hsl(40 30% 45%));
+  }
+  
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(45 50% 65%), hsl(40 40% 50%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-secondary rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary/50;
+}

@@ -1,0 +1,141 @@
+You are a senior full-stack engineer.
+Build a COMPLETE, ERROR-FREE, PRODUCTION-READY private trading dashboard.
+Do not rush. Do not skip any step. Verify everything before finishing.
+
+IMPORTANT RULES (READ CAREFULLY)
+- Build fresh but stable code.
+- Do NOT miss any feature listed.
+- If something is unclear, implement it in the safest and simplest way.
+- Prevent all runtime errors.
+- This must work fully in Replit without external setup.
+
+=====================================
+BRANDING (MANDATORY EVERYWHERE)
+=====================================
+Application name must be exactly:
+
+“ॐ श्री श्याम देवाय नमः Trader”
+
+Show this text clearly at the TOP of:
+- Login page
+- Admin dashboard
+- Client dashboard
+
+No other branding text like “VVIP Trader”.
+
+=====================================
+TECH STACK & DATA
+=====================================
+- Frontend: React
+- Backend: Node / Express
+- Database: Replit built-in PostgreSQL
+- ORM: Drizzle or equivalent
+- All data must persist after refresh and restart
+- Currency everywhere: INR (₹) only
+
+=====================================
+AUTHENTICATION & ROLES
+=====================================
+- Secure login with email + password
+- Roles:
+  1) Admin
+  2) Client
+- Admin and Client must NEVER see each other’s dashboard
+- Keep authentication simple and stable
+
+=====================================
+ADMIN DASHBOARD (DO NOT MISS ANYTHING)
+=====================================
+Admin must have FULL control.
+
+Admin can:
+- Create new clients (Add Client option MUST exist)
+- Edit client name
+- Add / edit CAPITAL with DATE
+- Add / edit PROFIT with DATE
+- Edit past dates and amounts
+- View all clients in a list
+- View each client’s capital, profit, withdrawals
+- Approve or reject withdrawal requests
+
+Admin UI must clearly show:
+- Client list
+- Capital history
+- Profit history
+- Pending withdrawals
+
+=====================================
+CLIENT DASHBOARD (STRICT RULES)
+=====================================
+Client must see:
+- Total Capital (₹)
+- Total Profit (₹)
+- Capital History table:
+  Date | Amount (₹)
+- Withdrawal History:
+  Date | Amount (₹) | Status
+- Wallet Address (saved)
+
+=====================================
+WITHDRAWAL LOGIC (VERY IMPORTANT)
+=====================================
+- Client can request withdrawal ONLY from PROFIT
+- Client CANNOT withdraw more than available profit
+- Not even ₹1 extra
+
+Withdrawal flow:
+1) Click “Request Withdrawal”
+2) Add / select wallet address
+3) Enter amount
+4) Confirm request
+
+After admin approval:
+- Amount auto-deducts from profit
+- Status updates in history
+
+Show proper error messages if:
+- Amount > profit
+- Invalid input
+
+=====================================
+DATA SAFETY & ERROR PREVENTION
+=====================================
+- Initialize all arrays properly (e.g. withdrawals = [])
+- Use Array.isArray checks before .map()
+- App must NOT crash on any page
+- Handle empty states cleanly
+
+=====================================
+UI / UX DESIGN (LUXURY VIP)
+=====================================
+Design style:
+- Premium dark theme (charcoal / deep slate, NOT pure black)
+- Soft gold / champagne accents only
+- Clean spacing
+- Rounded corners
+- Subtle shadows
+- Calm, professional, high-trust look
+- No loud colors
+
+Login page:
+- Centered form
+- Luxury, minimal, trustworthy
+
+Dashboards:
+- Card-based layout
+- Clean tables
+- Professional buttons
+
+=====================================
+FINAL VERIFICATION STEP (MANDATORY)
+=====================================
+Before finishing:
+- Verify Add Client exists and works
+- Verify Admin controls work
+- Verify Client withdrawal limit works
+- Verify no runtime errors
+- Verify branding text appears everywhere
+
+FINAL GOAL:
+A stable, luxury, private trading dashboard
+where Admin has full control and Client feels safe and professional.
